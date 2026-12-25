@@ -83,7 +83,10 @@ Thought 3: Leonid Levin is a mathematician and computer scientist. So Pavel Urys
 Action 3: Finish[yes]
 ```
 
-This is the action types:
- - Search[entity], which searches the exact entity on Wikipedia and returns the first paragraph if it exists. If not, it will return some similar entities to search.
- - Lookup[keyword], which returns the next sentence containing keyword in the current passage.
- - Finish[answer], which returns the answer and finishes the task.
+These are the action types:
+
+| Action            | Description                                                                                                                                  |
+|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| `Search[entity]`  | Searches the exact entity on Wikipedia and returns the first paragraph if it exists. If not, it will return some similar entities to search. |
+| `Lookup[keyword]` | Returns the next sentence containing keyword in the current passage.                                                                         |
+| `Finish[answer]`  | Returns the answer and finishes the task.                                                                                                    |
