@@ -2,7 +2,7 @@
 
 
 ## Setup
-The code [alfworld_cloude.py](alfworld_cloude.py) uses cloude as LLM service provider. 
+The code [alfworld_claude.py](alfworld_claude.py) uses claude as LLM service provider. 
 The package requirement and virtual environment install are as below.
 
 Create conda virtual environment `ai_react`:
